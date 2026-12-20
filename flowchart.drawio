@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="До N-го чётного числа" id="array">
+    <mxGraphModel page="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="a" vertex="1" parent="1" value="Начало функции" style="rounded=1;arcSize=50;fontSize=16;whiteSpace=wrap;strokeColor=#172b47;fillColor=#eff6ff">
+          <mxGeometry as="geometry" x="140" y="17" width="240" height="46" />
+        </mxCell>
+        <mxCell id="b" vertex="1" parent="1" value="Результат пуст&#10;Чётных чисел пока 0" style="rounded=0;fontSize=16;whiteSpace=wrap;strokeColor=#172b47;fillColor=#eff6ff">
+          <mxGeometry as="geometry" x="96" y="93" width="328" height="60" />
+        </mxCell>
+        <mxCell id="c" vertex="1" parent="1" value="Есть ещё элементы&#10;массива?" style="rhombus;fontSize=16;whiteSpace=wrap;strokeColor=#172b47;fillColor=#fff7de">
+          <mxGeometry as="geometry" x="88" y="184" width="344" height="128" />
+        </mxCell>
+        <mxCell id="d" vertex="1" parent="1" value="Запросить память ещё&#10;для одного числа" style="rounded=0;fontSize=16;whiteSpace=wrap;strokeColor=#172b47;fillColor=#eff6ff">
+          <mxGeometry as="geometry" x="110" y="360" width="300" height="60" />
+        </mxCell>
+        <mxCell id="e" vertex="1" parent="1" value="Память выделена?" style="rhombus;fontSize=16;whiteSpace=wrap;strokeColor=#172b47;fillColor=#fff7de">
+          <mxGeometry as="geometry" x="100" y="454" width="320" height="104" />
+        </mxCell>
+        <mxCell id="f" vertex="1" parent="1" value="Добавить очередное число&#10;Если оно чётное, увеличить счётчик" style="rounded=0;fontSize=16;whiteSpace=wrap;strokeColor=#172b47;fillColor=#eff6ff">
+          <mxGeometry as="geometry" x="94" y="601" width="332" height="70" />
+        </mxCell>
+        <mxCell id="g" vertex="1" parent="1" value="Найдено N&#10;чётных чисел?" style="rhombus;fontSize=16;whiteSpace=wrap;strokeColor=#172b47;fillColor=#fff7de">
+          <mxGeometry as="geometry" x="91" y="706" width="338" height="128" />
+        </mxCell>
+        <mxCell id="h" vertex="1" parent="1" value="Вернуть новый массив&#10;и его длину" style="rounded=1;arcSize=50;fontSize=16;whiteSpace=wrap;strokeColor=#172b47;fillColor=#eff6ff">
+          <mxGeometry as="geometry" x="105" y="887" width="310" height="66" />
+        </mxCell>
+        <mxCell id="i" vertex="1" parent="1" value="Освободить память&#10;результата" style="rounded=0;fontSize=16;whiteSpace=wrap;strokeColor=#172b47;fillColor=#eff6ff">
+          <mxGeometry as="geometry" x="445" y="601" width="290" height="70" />
+        </mxCell>
+        <mxCell id="j" vertex="1" parent="1" value="Вернуть пустой результат&#10;и длину 0" style="rounded=1;arcSize=50;fontSize=16;whiteSpace=wrap;strokeColor=#172b47;fillColor=#eff6ff">
+          <mxGeometry as="geometry" x="445" y="737" width="290" height="66" />
+        </mxCell>
+        <mxCell id="ab" edge="1" parent="1" value="" source="a" target="b" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.5;entryY=0;fontSize=14;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="bc" edge="1" parent="1" value="" source="b" target="c" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.5;entryY=0;fontSize=14;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="cd" edge="1" parent="1" value="Да" source="c" target="d" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.5;entryY=0;fontSize=14;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="ci" edge="1" parent="1" value="Нет" source="c" target="i" style="edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0.5;entryY=0;fontSize=14;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="590" y="248" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="de" edge="1" parent="1" value="" source="d" target="e" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.5;entryY=0;fontSize=14;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="ef" edge="1" parent="1" value="Да" source="e" target="f" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.5;entryY=0;fontSize=14;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="ei" edge="1" parent="1" value="Нет" source="e" target="i" style="edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0.5;entryY=0;fontSize=14;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="590" y="506" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fg" edge="1" parent="1" value="" source="f" target="g" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.5;entryY=0;fontSize=14;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="gh" edge="1" parent="1" value="Да" source="g" target="h" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.5;entryY=0;fontSize=14;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="gc" edge="1" parent="1" value="Нет" source="g" target="c" style="edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.5;entryX=0;entryY=0.5;fontSize=14;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="36" y="770" />
+              <mxPoint x="36" y="248" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ij" edge="1" parent="1" value="" source="i" target="j" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.5;entryY=0;fontSize=14;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
