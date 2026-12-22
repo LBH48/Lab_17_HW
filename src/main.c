@@ -1,39 +1,56 @@
 #define _CRT_SECURE_NO_WARNINGS
 #include <stdio.h>
 #include <stdlib.h>
-#ifdef _WIN32
-#include <windows.h>
-#endif
-
+#include <locale.h>
 #include "arrays.h"
 
 int main(void)
 {
     int n, need, i, size;
-    int *a, *part;
-#ifdef _WIN32
-    SetConsoleOutputCP(CP_UTF8);
-    SetConsoleCP(CP_UTF8);
-#endif
-    puts("Длина массива и номер чётного элемента:");
-    if (scanf("%d%d", &n, &need) != 2 || n < 1 || need < 1 || need > n) return 1;
-    a = calloc(n, sizeof *a);
-    if (a == NULL) return 1;
-    puts("Введите целые числа:");
-    for (i = 0; i < n; i++) {
-        if (scanf("%d", &a[i]) != 1) {
+    int *a, *result;
+
+    setlocale(LC_CTYPE, "");
+
+    printf("Копирование массива до N-го чётного числа включительно.\n");
+    printf("Введите длину массива и номер чётного числа N: ");
+    if (scanf("%d%d", &n, &need) != 2 || n < 1 || need < 1 || need > n)
+    {
+        printf("Длина должна быть положительной, N - от 1 до длины массива.\n");
+        return 1;
+    }
+
+    a = calloc(n, sizeof(int));
+    if (a == NULL)
+    {
+        printf("Недостаточно памяти.\n");
+        return 1;
+    }
+
+    printf("Введите %d целых чисел: ", n);
+    for (i = 0; i < n; i++)
+    {
+        if (scanf("%d", &a[i]) != 1)
+        {
+            printf("Ошибка ввода элемента массива.\n");
             free(a);
             return 1;
         }
     }
-    part = take_even(a, n, need, &size);
+
+    result = take_even(a, n, need, &size);
     free(a);
-    if (part == NULL) {
-        puts("Не хватает чётных элементов или памяти.");
+
+    if (result == NULL)
+    {
+        printf("Не хватает чётных чисел или памяти.\n");
         return 1;
     }
-    for (i = 0; i < size; i++) printf("%d ", part[i]);
-    putchar('\n');
-    free(part);
+
+    printf("Новый массив: ");
+    for (i = 0; i < size; i++)
+        printf("%d ", result[i]);
+    printf("\n");
+
+    free(result);
     return 0;
 }
